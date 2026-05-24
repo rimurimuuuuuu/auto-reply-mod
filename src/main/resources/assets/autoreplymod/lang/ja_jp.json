@@ -1,0 +1,6 @@
+{
+  "autoreply.status.on": "§a[AutoReply] 自動返信: ON",
+  "autoreply.status.off": "§c[AutoReply] 自動返信: OFF",
+  "autoreply.thinking": "§7[AutoReply] 返信を考えています...",
+  "autoreply.sent": "§a[AutoReply] 返信しました: "
+}
